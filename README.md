@@ -1,3 +1,7 @@
+> I'm now solving AoC in Gleam and the repo is hosted on Tangled!
+>
+> https://tangled.org/ankddev.fyi/aoc
+
 # AoC solutions
 
 My solutions to [Advent of Code](https://adventofcode.com/) in Rust
